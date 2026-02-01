@@ -242,8 +242,9 @@ local destroyFunc = game.Destroy
 	Inst.debrisAdd(part, 5) -- Destroys part after 5 seconds
 	```
 ]=]
-function Inst.debrisAdd(instance: Instance, delay: number)
+function Inst.debrisAdd(instance: Instance, delay: number): Instance
 	task.delay(delay, destroyFunc, instance)
+	return instance
 end
 
 return Inst
